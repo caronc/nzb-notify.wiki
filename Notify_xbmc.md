@@ -22,5 +22,5 @@ Valid syntaxes are as follows:
 Send a XBMC notification to our server listening on port 8080:
 ```bash
 # Assuming our {hostname} is xbmc.server.local
-python ./Notify.py xbmc://kodi.server.local
+python ./Notify.py xbmc://xbmc.server.local
 ```
