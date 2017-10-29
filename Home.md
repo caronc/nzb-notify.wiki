@@ -17,7 +17,7 @@ The following notification services are supported:
 * [[PushBullet|Notify_pushbullet]]
 * [[Pushover|Notify_pushover]]
 * [[Toasty|Notify_toasty]]
-* [[XBMC|Notify_kodi]]
+* [[XBMC|Notify_xbmc]]
 * [[Slack|Notify_slack]]
 * [[Twitter|Notify_twitter]]
 * [[MatterMost|Notify_mattermost]]
