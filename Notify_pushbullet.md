@@ -23,3 +23,11 @@ If neither a **{device_id}**, **#{channel}**, or **{email}** is specified, then 
 | device_id   | No       | Associated devices with your Pushbullet account can be found in your _Settings_ 
 | channel     | No       | Channels must be prefixed with a hash (#) or they will be interpreted as a device_id. Channels must be registered with your Pushbullet account to work.
 | email       | No       | Emails only work if you've registered them with your Pushbullet account.
+
+
+#### Example
+Send a Pushbullet notification to all devices:
+```bash
+# Assuming our {accesstoken} is abcdefghijklmno
+python ./Notify.py pbul://abcdefghijklmno
+```
