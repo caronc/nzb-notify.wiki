@@ -58,6 +58,6 @@ Send a slack notification to our channel #nuxref:
 # Assuming our {tokenA} is T1JJ3T3L2
 # Assuming our {tokenB} is A1BRTD4JD
 # Assuming our {tokenC} is TIiajkdnlazkcOXrIdevi7F
-# our channnel nuxref is represented by #nuxref
+# our channel nuxref is represented by #nuxref
 python ./Notify.py slack:///T1JJ3T3L2/A1BRTD4JD/TIiajkdnlazkcOXrIdevi7F/#nuxref
 ```
