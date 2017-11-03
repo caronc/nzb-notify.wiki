@@ -23,6 +23,7 @@ The following notification services are supported:
 * [[MatterMost|Notify_mattermost]]
 * [[Telegram|Notify_telegram]]
 * [[Pushjet|Notify_pushjet]]
+* [[E-Mail|Notify_email]]
 
 The following are just some general notification services you can configure to have posted to any website of your choice.  From there you can decide what actions you want to take.
 * [[JSON|Notify_Custom_JSON]]
