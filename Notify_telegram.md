@@ -15,6 +15,7 @@ To do this you will be required in a chat with the **[BotFather](https://botsfor
 Valid are as follows:
 * **tgram**:://**{bot_token}**/**{chat_id}**/
 * **tgram**:://**{bot_token}**/**{chat_id1}**/**{chat_id2}**/**{chat_id3}**/
+
 This can also be written like so:
 * **tgram**:://**{chat_id}**@**{bot_token}**/
 
