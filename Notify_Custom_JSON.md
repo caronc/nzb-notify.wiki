@@ -1,6 +1,6 @@
 ## JSON HTTP POST Notifications
 * **Source**: n/a
-* **Icon Support**: yes
+* **Icon Support**: Yes
 * **Message Format**: JSON
 * **Message Limit**: 32768 Characters per message
 
@@ -26,11 +26,11 @@ Valid syntaxes are as follows:
 ### Parameter Breakdown
 | Variable    | Required | Description
 | ----------- | -------- | -----------
-| hostname    | Yes      | The JSON Server's hostname
-| port        | No       | The port our JSON server is listening on. By default the port is **80** for **json://** and **443** for all **jsons://** references.
+| hostname    | Yes      | The Web Server's hostname
+| port        | No       | The port our Web server is listening on. By default the port is **80** for **json://** and **443** for all **jsons://** references.
 
 #### Example
-Send a JSON notification to our server listening on port 80:
+Send a JSON notification to our web server listening on port 80:
 ```bash
 # Assuming our {hostname} is json.server.local
 python ./Notify.py json://json.server.local
