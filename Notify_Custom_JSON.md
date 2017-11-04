@@ -1,6 +1,6 @@
 ## JSON HTTP POST Notifications
 * **Source**: n/a
-* **Icon Support**: Yes
+* **Icon Support**: No
 * **Message Format**: JSON
 * **Message Limit**: 32768 Characters per message
 
@@ -12,9 +12,15 @@ The format might look something like this:
    "version": "1.0",
    "title": "What A Great Movie Downloaded Successfully",
    "message": "Plenty of details here",
-   "image": "/a/path/to/an/image/to/represent/the/status.jpg"
+   "type": "info"
 }
 ```
+
+The *type* will be one of the following:
+* **info**: An informative type message
+* **success**: A successful report
+* **failure**: A failure report
+* **warning**: A warning report
 
 ### Syntax
 Valid syntaxes are as follows:
