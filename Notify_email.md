@@ -53,6 +53,9 @@ Some mail servers will require your {userid} to be your full email address. In t
 | from_name   | No       | With respect to {from_email}, this allows you to provide a name with your *ReplyTo* address.
 | timeout   | No       | How long to wait for your SMTP server in seconds before giving up.  The default is 30 seconds.  If you want to adjust the timeout, simply specify it as an argument on your URL.
 
+To eliminate any confusion, any url parameter (key=value) specified will over-ride what was detected in the url; hence:
+* mailto://usera:pass123@domain.com?user=foobar@domain.com: the userid of _foobar_ would over-ride the userid _usera_ specified.  However since the password was not over-ridden, the password of _pass123_ would be used still.
+
 #### Example
 Send a email notification to our hotmail account:
 ```bash
