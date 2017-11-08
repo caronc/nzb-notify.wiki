@@ -19,6 +19,7 @@ The following notification services are supported:
 * [[PushBullet|Notify_pushbullet]]
 * [[Pushjet|Notify_pushjet]]
 * [[Pushover|Notify_pushover]]
+* [[Rocket.Chat|Notify_rocketchat]]
 * [[Slack|Notify_slack]]
 * [[Super Toasty|Notify_toasty]]
 * [[Telegram|Notify_telegram]]
