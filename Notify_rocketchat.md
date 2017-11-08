@@ -28,7 +28,7 @@ Secure connections (via https) should be referenced using **rockets://** where a
 | user        | Yes      | The user identifier you've associated with your Rocket.Chat server.
 | password    | Yes      | The password identifier you've associated with your Rocket.Chat server.
 | hostname    | Yes      | The Rocket.Chat server you're sending your notification to.
-| port        | No       | The port the Rocket.Chat server is listening on. By default the port is **80** for **kodi://** and **443** for all **kodis://** references.
+| port        | No       | The port the Rocket.Chat server is listening on. By default the port is **80** for **rocket://** and **443** for all **rockets://** references.
 | room_id     | No       | A room identifier.
 | channel     | No       | Channels must be prefixed with a hash (#) or they will be interpreted as a room_id. Channels must be registered with your Rocket.Chat server to work.
 
