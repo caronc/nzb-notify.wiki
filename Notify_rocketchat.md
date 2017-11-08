@@ -38,7 +38,7 @@ python ./Notify.py rocket://l2g:awes0m3!@rocket.server.local/#nuxref
 ## Setup
 Here is how i set up a quick rocket.chat server to test against.  This may or may not be useful to other people. 
 ### Docker
-Based on [this source](https://hub.docker.com/_/rocket.chat/).:
+Based on [this source](https://hub.docker.com/_/rocket.chat/):
 ```bash
 # Docker (assuming a connection to docker.io)
 sudo docker pull rocket.chat
