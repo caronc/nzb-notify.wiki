@@ -7,6 +7,7 @@ Notify is a script that allows you to automatically send a notification to a num
 ## Notification Services:
 The following notification services are supported:
 * [[Boxcar|Notify_boxcar]]
+* [[Discord|Notify_discord]]
 * [[E-Mail|Notify_email]]
 * [[Faast|Notify_faast]]
 * [[Growl|Notify_growl]]
