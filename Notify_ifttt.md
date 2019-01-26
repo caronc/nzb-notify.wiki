@@ -19,7 +19,7 @@ In the above example the **WebhookID** is ```b1lUk7b9LpGakJARKBwRIZ```. You will
 
 ### Syntax
 Valid syntaxes are as follows:
-* **ifttt**://**{WebhookID}**/**{Event}**/
+* **ifttt**://**{WebhookID}**@**{Event}**/
 * **ifttt**://**{WebhookID}**@**{Event}**/**{Value1}**/
 * **ifttt**://**{WebhookID}**@**{Event}**/**{Value1}**/**{Value2}**/**{Value3}**/
 
